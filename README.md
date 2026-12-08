@@ -77,6 +77,7 @@ Mechanical / thermal / physical properties of engineering materials — for mate
 - 🟢 🧪 **[NIST Standard Reference Data (SRD)](https://www.nist.gov/srd)** — Catalog of dozens of authoritative reference databases (thermophysical, kinetics, alloys, ceramics, diffusion, etc.).
 - 🟡 🧪 **[MatWeb](https://www.matweb.com/)** — Datasheets for 100k+ metals, polymers, ceramics, and composites; free search with paid bulk export.
 - 🟡 🧪 **[Matmatch](https://matmatch.com/)** — Engineering materials selection database (~30k+ materials) with supplier links.
+- 🟢 🧪 **[Resilios outgassing checker](https://resilios.com/tools/outgassing-checker/)** — Free search of NASA ASTM E595 outgassing data (TML/CVCM) for spacecraft materials, with pass/fail and same-chemistry alternatives.
 - 🟡 🧪 **[NIMS MatNavi / DICE](https://mits.nims.go.jp/en/)** — NIMS materials databases: polymers (PoLyInfo), inorganic, metallic, superconductors, diffusion, creep, and more.
 - 🔴 🧪 **[Springer Materials](https://materials.springer.com/)** — Landolt-Börnstein and curated property data across all material classes, with visualization tools.
 - 🔴 🧪 **[Ansys Granta (MaterialUniverse / MI)](https://www.ansys.com/products/materials)** — Industry-standard materials property database and selection software.
